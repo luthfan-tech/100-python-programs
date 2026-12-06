@@ -91,14 +91,6 @@ The goal is not to upload 100 random solutions, but to build programming logic t
 
 ---
 
-## 📸 Screenshots / Demo
-
-<!-- TODO: Optional — add screenshots of sample terminal outputs -->
-
-- **Sample Terminal Run:** `![Terminal Output](path/to/screenshot-terminal.png)`
-
----
-
 ## Note
 
 This is a learning repository, not a collection of perfect projects.
