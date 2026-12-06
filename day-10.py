@@ -64,7 +64,7 @@ What’s happening?
 -This is useful for validating numeric input entered as text.
 '''
 
-# Program 040: Convert String to List of CharactersProgram
+# Program 040: Convert String to List of Characters
 
 text = input("Enter a string: ")
 
