@@ -1,4 +1,4 @@
-# Program 033: Check Positive or Negative
+# Program 033: Capitalize Each Word (Title Case)
 
 text = input("Enter a sentence: ")
 
@@ -18,7 +18,7 @@ What’s happening?
 -Python treats spaces as word boundaries, so it automatically detects where each word starts.
 '''
 
-# Program 034: Check Positive or Negative
+# Program 034: Count Words in a Sentence
 
 text = input("Enter a sentence: ")
 
@@ -39,7 +39,7 @@ What’s happening?
 -len() counts how many items are in that list, which gives the total number of words.
 '''
 
-# Program 035: Check Positive or Negative
+# Program 035: Find Longest Word in a Sentence
 
 text = input("Enter a sentence: ")
 
@@ -70,7 +70,7 @@ What’s happening?
 -At the end, the longest word found is printed.
 '''
 
-# Program 036: Check Positive or Negative
+# Program 036: Check Substring Presence
 
 main_text = input("Enter a sentence or text: ")
 substring = input("Enter the substring to search: ")
